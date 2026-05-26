@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Skincare</title>
+<meta charset="utf-8">
+<meta name="viewport"content="width=device-width,initial-scale=1">
+
+<style>
+* {box-sizing: border-box;}
+
+body {
+	font-family: arial;
+	margin: 0;
+}
+header {
+	padding: 60px;
+	text-align: center;
+	background: lightpink;
+	color: white;
+}
+
+.navbar {
+	display: flex;
+	background-color: lightblue;
+}
+
+.navbar a {
+	color: white;
+	padding: 14px 20px;
+	text-decoration: none;
+	text-align: center;
+}
+
+.navbar a:hover {
+	background-color: #ddd;
+	color: black;
+}
+
+.container {
+	display: flex;
+	flex-wrap: wrap;
+}
+
+.kiri {
+	flex: 25%;
+	background-color: lightgreen;
+	padding: 20px
+}
+
+.kanan {
+	flex: 25%;
+	background-color: lightgreen;
+	padding: 20px;
+}
+
+.main {
+	width: 50%;
+	background-color: white;
+	padding: 20px;
+}
+
+.fakeimg {
+	background-color: lightpink;
+	width: 100%;
+	padding: 20px;
+	text-align: center;
+	color: black;
+}
+
+footer {
+	padding: 20px;
+	text-align: center;
+	background: #ddd;
+}
+
+@media screen and (max-width: 700px) {
+	.container,.navbar {
+		flex-direction: column;
+	}
+}
+</style>
+</head>
+<body>
+<header>
+	<h1>SKINCARE</h1>
+	<p>glowing <b>mencerahkan</b>
+	murah</p>
+</header>
+
+<div class="navbar">
+	<a href="#">Home</a>
+	<a href="#">Profile</a>
+	<a href="#">Sales</a>
+	<a href="#">Promo</a>
+</div>
+
+<div class="container">
+
+	<div class="kiri">
+		<h2>Tentang</h2>
+		<h5>Skincare</h5>
+<div class="fakeimg">
+	<img src="lipcamile.jpg" width="200px">
+	</div>
+</div>
+
+	<div class="main">
+		<h2>Camile</h2>
+		<h5>Bandung, 10 maret 2026</h5>
+   
+		<div class="fakeimg">
+			<img src="camile.jpg" width="300px">
+		</div>
+
+
+<p> Skincare Camile merupakan produk skincare untuk mencerahkan wajah</p>
+    <br>
+
+<h2>Camile Beauty</h2>
+<h5>Bandung, 10 maret 2026 </h5>
+
+<div class="fakeimg"> 
+	<img src="bodylation.jpg" width="200px">
+</div>
+
+<p>Camile Beauty merupakan produk skincare terlaris yang dijual di tiktok shop</p>
+
+ </div>
+
+<div class="kanan">
+		<h2>Tentang</h2>
+		<h5>Skincare</h5>
+<div class="fakeimg">
+	<img src="camilebeauty.jpg" width="200px">
+</div>
+	</div>
+</div>
+<footer>
+	&copy;2026.Skincare. All Right Reserved.
+</footer>
+</body>
+</html>
